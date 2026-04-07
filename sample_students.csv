@@ -1,0 +1,16 @@
+Student ID,Name,Subject,Marks,Attendance
+STU001,Aarav Sharma,Data Structures,85,82
+STU001,Aarav Sharma,Operating Systems,72,82
+STU002,Priya Patel,Data Structures,52,68
+STU002,Priya Patel,Operating Systems,48,68
+STU003,Rahul Verma,Data Structures,,55
+STU003,Rahul Verma,Operating Systems,35,55
+STU004,Kavya Nair,Data Structures,95,98
+STU004,Kavya Nair,Operating Systems,92,98
+STU004,Kavya Nair,Database Systems,,
+STU005,Arjun Reddy,Data Structures,12,30
+STU005,Arjun Reddy,Operating Systems,15,30
+STU006,Neha Gupta,Data Structures,78,90
+STU006,Neha Gupta,Operating Systems,82,90
+STU007,Rohan Desai,Data Structures,65,75
+STU007,Rohan Desai,Operating Systems,70,75
